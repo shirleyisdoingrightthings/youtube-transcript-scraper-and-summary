@@ -108,8 +108,8 @@ python3 -B notion_read.py "<Notion Page URL or ID>"
 .
 ├── README.md / README.en.md    # Bilingual project homepages (ZH / EN)
 ├── LICENSE                     # MIT License
-├── SKILL.md                    # Agent skill entry point (Notion comment revision & Ratchet loop)
-├── CLAUDE.md / AGENTS.md       # Core workflow orchestration & quality gates (symlinked)
+├── SKILL.md                    # Single source of truth (orchestration, quality gates, Notion revision & Ratchet loop)
+├── CLAUDE.md / AGENTS.md       # Lightweight entry pointers to SKILL.md (AGENTS.md symlinked to CLAUDE.md)
 ├── glossary.md                 # Bilingual AI terminology & translation glossary
 ├── radar.py                    # Daily Podcast Radar (RSS polling + relative velocity scoring)
 ├── radar_channels.json         # Tracked podcast channels & guest watchlist

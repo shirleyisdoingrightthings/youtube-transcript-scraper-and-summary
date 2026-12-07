@@ -108,8 +108,8 @@ python3 -B notion_read.py "<Notion 页面 URL 或 ID>"
 .
 ├── README.md / README.en.md    # 中 / 英双语项目主页
 ├── LICENSE                     # MIT 开源协议
-├── SKILL.md                    # Agent 技能入口（含 Notion 评论协同改稿与棘轮自进化）
-├── CLAUDE.md / AGENTS.md       # 主工作流编排与质量闸门规范（AGENTS.md 软链至 CLAUDE.md）
+├── SKILL.md                    # 唯一主规范入口（全工作流编排、质量闸门、Notion 评论协同改稿与棘轮自进化）
+├── CLAUDE.md / AGENTS.md       # 轻量入口指针（指向 SKILL.md，AGENTS.md 软链至 CLAUDE.md）
 ├── glossary.md                 # AI 行业中英文术语与译法统一表
 ├── radar.py                    # 日常选题播客雷达（RSS 采样 + 相对热度打分）
 ├── radar_channels.json         # 监控频道白名单与关注嘉宾名单
